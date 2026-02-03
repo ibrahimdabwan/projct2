@@ -9,6 +9,7 @@ class _ForgotpasswdState extends State<Forgotpasswd> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+        Directionality(textDirection: TextDirection.rtl, child: Form(...));
       appBar: AppBar(title: Text('نسيت كلمة السر')),
       Form(key: formkey, child: Column(children: []));
       TextField(
