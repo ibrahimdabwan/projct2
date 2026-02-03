@@ -9,8 +9,10 @@ class _CreateAccountState extends State<CreateAccount> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text('إنشاء حساب جديد')),
-        final GlobalKey<FormState> formkey = GlobalKey();
+       // Directionality(textDirection: TextDirection.rtl, child: Column(children: [SizedBox(height:25), /* TextFields + Buttons */]));
+
+        appBar: AppBar(title: Text('إنشاء حساب جديد')),
+        var GlobalKey<FormState> formkey = GlobalKey();
     Form(key: formkey, child: Column(children: [TextField(
       controller: nameController,
       decoration: InputDecoration(labelText: 'الأسم'),
