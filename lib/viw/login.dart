@@ -27,6 +27,12 @@ class _LoginState extends State<Login> {
         onPressed: () {},
         child: Text('دخول'),
       )
+        onPressed: () async {
+      Map respons = await _acount.login({
+        'phone': phoneController.text.trim(),
+        'password': passwdController.text.trim(),
+      });
+    }
 
       SizedBox(
         height: 200,
