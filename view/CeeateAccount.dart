@@ -31,6 +31,11 @@ class _CreateAccountState extends State<CreateAccount> {
     validator: (value) => value!.isEmpty ? 'حقل مطلوب' : null,
     validator: (value) => value!.isEmpty ? 'حقل مطلوب' : null,
     validator: (value) => value!.isEmpty ? 'حقل مطلوب' : null,
+    onPressed: () async {
+    if (formkey.currentState!.validate()) {
+    await ControlAcount().creatrAcount({/* بيانات */});
+    }
+    }
 
 
     ElevatedButton(onPressed: () {}, child: Text('إنشاء حساب جديد')),
