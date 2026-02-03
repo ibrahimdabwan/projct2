@@ -9,26 +9,26 @@ class _ForgotpasswdState extends State<Forgotpasswd> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: Text('نسيت كلمة السر'),
-        TextField(
-          controller: phoneController,
-          decoration: InputDecoration(labelText: 'رقم الهاتف/البريد'),
-        ),
-        TextField(
-          controller: passwdController,
-          decoration: InputDecoration(labelText: 'كلمة السر الجديدة'),
-        ),
-        ElevatedButton(
-          onPressed: () async {
-            await ControlAcount().fPassword({
-              'phone': phoneController.text,
-              'password': passwdController.text,
-            });
-          },
-          child: Text('تعديل'),
-        ),
+      appBar: AppBar(title: Text('نسيت كلمة السر')),
+      TextField(
+        controller: phoneController,
+        decoration: InputDecoration(labelText: 'رقم الهاتف/البريد'),
       ),
+      TextField(
+        controller: passwdController,
+        decoration: InputDecoration(labelText: 'كلمة السر الجديدة'),
+      ),
+      ElevatedButton(
+        onPressed: () async {
+          await ControlAcount().fPassword({
+            'phone': phoneController.text,
+            'password': passwdController.text,
+          });
+        },
+        child: Text('تعديل'),
+      ),
+        showDialog(context: context, builder: (_) => AlertDialog(title: Text('تم التعديل')));
+
     );
   }
 }
