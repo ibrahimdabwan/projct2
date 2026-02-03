@@ -33,8 +33,16 @@ class _LoginState extends State<Login> {
         'password': passwdController.text.trim(),
       });
     }
+    showDialog(
+      context: context,
+      builder: (_) => AlertDialog(
+        title: Text(respons['title']),
+        content: Text(respons['content']),
+      ),
+    );
 
-      SizedBox(
+
+    SizedBox(
         height: 200,
         child: PageView(
           children: [
