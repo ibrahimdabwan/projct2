@@ -10,10 +10,11 @@ class _CreateAccountState extends State<CreateAccount> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: Text('إنشاء حساب جديد')),
-      TextField(
-        controller: nameController,
-        decoration: InputDecoration(labelText: 'الأسم'),
-      ),
+        final GlobalKey<FormState> formkey = GlobalKey();
+    Form(key: formkey, child: Column(children: [TextField(
+      controller: nameController,
+      decoration: InputDecoration(labelText: 'الأسم'),
+    ),
       TextField(
         controller: emailController,
         decoration: InputDecoration(labelText: 'Email'),
@@ -25,7 +26,9 @@ class _CreateAccountState extends State<CreateAccount> {
       TextField(
         controller: passwdController,
         decoration: InputDecoration(labelText: 'كلمة السر'),
-      ),
+      ),])),
+
+
       ElevatedButton(onPressed: () {}, child: Text('إنشاء حساب جديد')),
     );
   }
