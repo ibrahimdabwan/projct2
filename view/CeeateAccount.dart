@@ -26,6 +26,7 @@ class _CreateAccountState extends State<CreateAccount> {
         controller: passwdController,
         decoration: InputDecoration(labelText: 'كلمة السر'),
       ),
+      ElevatedButton(onPressed: () {}, child: Text('إنشاء حساب جديد')),
     );
   }
 }
