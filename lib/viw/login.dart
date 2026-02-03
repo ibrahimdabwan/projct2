@@ -43,6 +43,10 @@ class _LoginState extends State<Login> {
     if (respons['val'] != 0) {
       Navigator.of(context).pushNamedAndRemoveUntil('home', (_) => false);
     }
+    GestureDetector(
+      onTap: () => Navigator.of(context).pushNamed('fpas'),
+      child: Text('نسيت كلمة السر؟'),
+    )
 
 
 
