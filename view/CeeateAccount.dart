@@ -29,6 +29,7 @@ class _CreateAccountState extends State<CreateAccount> {
       ),])),
     validator: (value) => value!.isEmpty ? 'حقل مطلوب' : null,
     validator: (value) => value!.isEmpty ? 'حقل مطلوب' : null,
+    validator: (value) => value!.isEmpty ? 'حقل مطلوب' : null,
 
 
     ElevatedButton(onPressed: () {}, child: Text('إنشاء حساب جديد')),
