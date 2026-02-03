@@ -27,9 +27,10 @@ class _CreateAccountState extends State<CreateAccount> {
         controller: passwdController,
         decoration: InputDecoration(labelText: 'كلمة السر'),
       ),])),
+    validator: (value) => value!.isEmpty ? 'حقل مطلوب' : null,
 
 
-      ElevatedButton(onPressed: () {}, child: Text('إنشاء حساب جديد')),
+    ElevatedButton(onPressed: () {}, child: Text('إنشاء حساب جديد')),
     );
   }
 }
