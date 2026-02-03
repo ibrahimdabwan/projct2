@@ -7,6 +7,14 @@ class Home extends StatelessWidget {
 
         final List<String> images = ['img/1.png', 'img/2.png'];
         SizedBox(height: 220, child: ListView.builder(scrollDirection: Axis.horizontal, itemCount: images.length, itemBuilder: (ctx,i)=>Image.asset(images[i])));
+    Container(
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(20),
+        boxShadow: [BoxShadow(color: Colors.black12, blurRadius: 4)],
+        image: DecorationImage(image: AssetImage(images[i]), fit: BoxFit.cover),
+      ),
+    )
+
     );
   }
 }
