@@ -40,6 +40,10 @@ class _LoginState extends State<Login> {
         content: Text(respons['content']),
       ),
     );
+    if (respons['val'] != 0) {
+      Navigator.of(context).pushNamedAndRemoveUntil('home', (_) => false);
+    }
+
 
 
     SizedBox(
