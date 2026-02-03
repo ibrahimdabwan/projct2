@@ -37,6 +37,7 @@ class _CreateAccountState extends State<CreateAccount> {
     }
     }
     showDialog(context: context, builder: (_) => AlertDialog(title: Text('نجاح')));
+    Navigator.of(context).pushNamed('home');
 
 
 
