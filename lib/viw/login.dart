@@ -18,6 +18,11 @@ class _LoginState extends State<Login> {
         decoration: InputDecoration(labelText: 'رقم الهاتف أو الايميل'),
         keyboardType: TextInputType.emailAddress,
       ),
+      TextField(
+        controller: passwdController,
+        decoration: InputDecoration(labelText: 'كلمة السر'),
+        obscureText: true,
+      ),
 
       SizedBox(
         height: 200,
