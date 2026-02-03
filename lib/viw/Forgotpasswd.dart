@@ -15,6 +15,10 @@ class _ForgotpasswdState extends State<Forgotpasswd> {
           controller: phoneController,
           decoration: InputDecoration(labelText: 'رقم الهاتف/البريد'),
         ),
+        TextField(
+          controller: passwdController,
+          decoration: InputDecoration(labelText: 'كلمة السر الجديدة'),
+        ),
       ),
     );
   }
