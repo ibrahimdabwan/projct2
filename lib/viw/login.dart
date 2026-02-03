@@ -51,6 +51,10 @@ class _LoginState extends State<Login> {
       onTap: () => Navigator.of(context).pushNamed('creatAc'),
       child: Text('إنشاء حساب جديد'),
     )
+    GestureDetector(
+      onTap: () => Navigator.of(context).pushNamed('home'),
+      child: Text('الدخول كضيف'),
+    )
 
 
 
