@@ -13,6 +13,11 @@ class _LoginState extends State<Login> {
     return Scaffold(
       appBar: AppBar(title: Text('تسجيل الدخول')),
       body: Center(child: Text('Login Page')),
+      TextField(
+        controller: phoneController,
+        decoration: InputDecoration(labelText: 'رقم الهاتف أو الايميل'),
+        keyboardType: TextInputType.emailAddress,
+      ),
 
       SizedBox(
         height: 200,
