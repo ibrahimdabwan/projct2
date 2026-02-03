@@ -36,6 +36,8 @@ class _CreateAccountState extends State<CreateAccount> {
     await ControlAcount().creatrAcount({/* بيانات */});
     }
     }
+    showDialog(context: context, builder: (_) => AlertDialog(title: Text('نجاح')));
+
 
 
     ElevatedButton(onPressed: () {}, child: Text('إنشاء حساب جديد')),
