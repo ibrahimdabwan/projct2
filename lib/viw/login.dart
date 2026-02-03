@@ -55,6 +55,12 @@ class _LoginState extends State<Login> {
       onTap: () => Navigator.of(context).pushNamed('home'),
       child: Text('الدخول كضيف'),
     )
+    Padding(
+      padding: const EdgeInsets.all(15),
+      child: Column(
+        children: [/* جميع Widgets السابقة */],
+      ),
+    )
 
 
 
