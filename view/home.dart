@@ -14,6 +14,8 @@ class Home extends StatelessWidget {
         image: DecorationImage(image: AssetImage(images[i]), fit: BoxFit.cover),
       ),
     )
+    final List<String> smallImages = ['img/s1.png','img/s2.png'];
+    ListView.builder(scrollDirection: Axis.horizontal, itemCount: smallImages.length, itemBuilder: (ctx,i)=>Container(decoration: BoxDecoration(image: DecorationImage(image: AssetImage(smallImages[i]))))));
 
     );
   }
