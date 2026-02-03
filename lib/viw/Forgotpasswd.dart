@@ -19,6 +19,15 @@ class _ForgotpasswdState extends State<Forgotpasswd> {
           controller: passwdController,
           decoration: InputDecoration(labelText: 'كلمة السر الجديدة'),
         ),
+        ElevatedButton(
+          onPressed: () async {
+            await ControlAcount().fPassword({
+              'phone': phoneController.text,
+              'password': passwdController.text,
+            });
+          },
+          child: Text('تعديل'),
+        ),
       ),
     );
   }
