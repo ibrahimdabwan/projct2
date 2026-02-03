@@ -47,6 +47,11 @@ class _LoginState extends State<Login> {
       onTap: () => Navigator.of(context).pushNamed('fpas'),
       child: Text('نسيت كلمة السر؟'),
     )
+    GestureDetector(
+      onTap: () => Navigator.of(context).pushNamed('creatAc'),
+      child: Text('إنشاء حساب جديد'),
+    )
+
 
 
 
