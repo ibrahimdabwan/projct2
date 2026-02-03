@@ -44,6 +44,19 @@ class _CreateAccountState extends State<CreateAccount> {
 
 
     ElevatedButton(onPressed: () {}, child: Text('إنشاء حساب جديد')),
+
+    class Forgotpasswd extends StatefulWidget {
+    @override
+    State<Forgotpasswd> createState() => _ForgotpasswdState();
+    }
+
+    class _ForgotpasswdState extends State<Forgotpasswd> {
+    @override
+    Widget build(BuildContext context) {
+    return Scaffold(appBar: AppBar(title: Text('نسيت كلمة السر')));
+    }
+    }
+
     );
   }
 }
