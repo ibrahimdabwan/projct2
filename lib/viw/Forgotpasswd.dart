@@ -10,6 +10,7 @@ class _ForgotpasswdState extends State<Forgotpasswd> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: Text('نسيت كلمة السر')),
+      Form(key: formkey, child: Column(children: []));
       TextField(
         controller: phoneController,
         decoration: InputDecoration(labelText: 'رقم الهاتف/البريد'),
