@@ -8,6 +8,14 @@ class Forgotpasswd extends StatefulWidget {
 class _ForgotpasswdState extends State<Forgotpasswd> {
   @override
   Widget build(BuildContext context) {
-    return Scaffold(appBar: AppBar(title: Text('نسيت كلمة السر')));
+    return Scaffold(
+      appBar: AppBar(
+        title: Text('نسيت كلمة السر'),
+        TextField(
+          controller: phoneController,
+          decoration: InputDecoration(labelText: 'رقم الهاتف/البريد'),
+        ),
+      ),
+    );
   }
 }
