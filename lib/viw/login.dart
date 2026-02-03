@@ -23,6 +23,10 @@ class _LoginState extends State<Login> {
         decoration: InputDecoration(labelText: 'كلمة السر'),
         obscureText: true,
       ),
+      ElevatedButton(
+        onPressed: () {},
+        child: Text('دخول'),
+      )
 
       SizedBox(
         height: 200,
