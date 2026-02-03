@@ -8,6 +8,24 @@ class CreateAccount extends StatefulWidget {
 class _CreateAccountState extends State<CreateAccount> {
   @override
   Widget build(BuildContext context) {
-    return Scaffold(appBar: AppBar(title: Text('إنشاء حساب جديد')));
+    return Scaffold(
+      appBar: AppBar(title: Text('إنشاء حساب جديد')),
+      TextField(
+        controller: nameController,
+        decoration: InputDecoration(labelText: 'الأسم'),
+      ),
+      TextField(
+        controller: emailController,
+        decoration: InputDecoration(labelText: 'Email'),
+      ),
+      TextField(
+        controller: phoneController,
+        decoration: InputDecoration(labelText: 'رقم الهاتف'),
+      ),
+      TextField(
+        controller: passwdController,
+        decoration: InputDecoration(labelText: 'كلمة السر'),
+      ),
+    );
   }
 }
